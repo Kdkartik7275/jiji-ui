@@ -1,16 +1,90 @@
-# jiji_assignment
+Learn with Jiji - AI Learning Companion
+About the Screen
+This is the landing screen for "Learn with Jiji," an AI-driven learning companion platform. It serves as the main interface where users can explore learning resources.
 
-A new Flutter project.
 
-## Getting Started
+Technical Implementation
+Architecture:
 
-This project is a starting point for a Flutter application.
+Feature-based folder structure (features/landing)
+Separated widgets for reusability
+Custom theme system with dedicated theme files
 
-A few resources to get you started if this is your first Flutter project:
+UI Components:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+landing_view.dart - Main screen implementation
+search_field.dart - Custom search widget
+jiji_says_card.dart - AI message display card
+resource_row.dart - Learning resource cards
+bullet_point.dart - List item widget
+rounded_container.dart - Reusable container component
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Theming:
+
+Centralized color scheme (colors.dart)
+Custom widget themes (app bar, buttons, text fields)
+Consistent typography (texttheme.dart)
+
+How I Used AI Tools
+
+Code organization and naming suggestions
+This README documentation
+
+
+Project Structure:
+
+jiji_assignment/
+├── lib/
+│   ├── main.dart
+│   ├── common/
+│   │   └── containers/
+│   │       └── rounded_container.dart
+│   ├── core/
+│   │   ├── constants/
+│   │   │   ├── app_images.dart
+│   │   │   └── colors.dart
+│   │   └── utils/
+│   │       └── theme/
+│   │           ├── widget_theme/
+│   │           │   ├── appbar_theme.dart
+│   │           │   ├── elevated_button_theme.dart
+│   │           │   ├── textfield_theme.dart
+│   │           │   └── texttheme.dart
+│   │           └── theme.dart
+│   └── features/
+│       └── landing/
+│           ├── view/
+│           │   └── landing_view.dart
+│           └── widgets/
+│               ├── bullet_point.dart
+│               ├── jiji_says_card.dart
+│               ├── resource_row.dart
+│               └── search_field.dart
+├── assets/
+├── android/
+└── ios/
+
+
+Running the App:
+Prerequisites
+
+Flutter SDK (3.0 or higher)
+Android Studio / VS Code with Flutter extensions
+Android device or emulator
+
+# Clone the repository
+git clone https://github.com/Kdkartik7275/jiji-ui.git
+
+# Navigate to project directory
+cd jiji_assignment
+
+# Get dependencies
+flutter pub get
+
+# Run the app
+flutter run
+
+
+Building APK:
+flutter build apk --release
+
